@@ -40,7 +40,8 @@ cp .env.example .env
 ### Running the Assistant
 
 ```bash
-python main.py
+python -m .venv report_building_agent
+(.venv) python project/starter/main.py
 ```
 
 ## Project Structure
